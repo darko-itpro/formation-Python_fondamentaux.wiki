@@ -1,4 +1,4 @@
-Nous allons utiliser la fonction précédente pour voir l’approche par les tests. Suivez les explications.
+Les tests sont un outil fondamental pour tout bon développement. Vous allez compléter les fonctions écrites précédemment par des tests.
 
 ## Aide mémoire
 Dans la suite
