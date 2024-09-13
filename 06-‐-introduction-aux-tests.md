@@ -6,7 +6,7 @@ Dans la suite
 - `value` représente le retour de cette fonction.
 - `expected_value` représente la valeur attendue.
 
-### Écrire un test
+## Écrire un test
 Créer un fichier `test_nom_ce_qui_est_teste.py`.
 Créer des fonctions de test du type :
 ```python
@@ -15,7 +15,7 @@ def test_tested_case():
     assert expected_value == value
 ```
 
-### Tester la levée d’exception
+## Tester la levée d’exception
 ```python
 def test_exception_raised():
     with pytest.raises(ExpectedError):
