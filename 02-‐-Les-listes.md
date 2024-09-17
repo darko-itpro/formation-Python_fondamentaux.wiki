@@ -5,14 +5,14 @@ Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suiv
 ## Exercice
 Nous allons représenter un épisode de *Stranger Code* de la manière suivante :
 ```Python
-["The new Project", 1, 98, 0]
+["The new Project", 1, 98, False]
 ```
 
 Un épisode est représenté par une liste où :
 * Le premier élément est le titre
 * Le second est le numéro de l’épisode
 * Le troisième est la durée
-* Le quatrième est un entier représentant le nombre de fois où l’épisode a été vu. 
+* Le quatrième est un booléen représentant si l’épisode a été vu ou non. 
 
 Cette valeur est déclarée et affectée à une variable dans le fichier `exo_02.py`.
 
