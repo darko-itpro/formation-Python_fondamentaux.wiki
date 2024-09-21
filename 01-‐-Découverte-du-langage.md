@@ -2,8 +2,8 @@ Dans les exercices suivants, il vous sera demandé d’afficher une valeur. **N�
 
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suivants :
-* `exos/exo_01a.py`que vous devrez créer.
-* `exos/exo_01b.py`qui vous est fourni.
+* `exos/base/exo_01a.py`que vous devrez créer.
+* `exos/base/exo_01b.py`qui vous est fourni.
 
 ## premier exercice
 Pour votre premier code, commencez par créer un fichier source `exo_01a.py` dans le répertoire `exos`.
