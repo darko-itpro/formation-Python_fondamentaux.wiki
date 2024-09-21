@@ -26,8 +26,8 @@ else:
 
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suivants :
-* `exos/exo_03_01.py`qui vous est fourni.
-* `exos/exo_03_02.py`qui vous est fourni.
+* `exos/base/exo_03_01.py`qui vous est fourni.
+* `exos/base/exo_03_02.py`qui vous est fourni.
 
 ## Premier exercice
 Le fichier source `exo_03_01.py` contient la déclaration de deux variables auxquelles sont affectées des données correspondant à deux épisodes : un épisode vu et un non vu.
