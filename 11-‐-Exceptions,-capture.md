@@ -1,3 +1,14 @@
+## Aide mémoire
+Capturer une exception se fait avec la structure :
+```python
+try:
+    …
+except ValueError:
+    do_something_for_exception()
+```
+
+Ici, le code sait gérer une `ValueError`.
+
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez revenir sur un des premiers fichiers :
 * `stage/exo_01b.py`qui vous est fourni.
