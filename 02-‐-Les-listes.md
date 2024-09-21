@@ -1,6 +1,6 @@
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suivants :
-* `exos/exo_02.py`qui vous est fourni.
+* `exos/base/exo_02.py`qui vous est fourni.
 
 ## Exercice
 Nous allons représenter un épisode de *Stranger Code* de la manière suivante :
