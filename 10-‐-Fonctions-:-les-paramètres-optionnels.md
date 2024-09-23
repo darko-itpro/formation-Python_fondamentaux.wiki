@@ -1,5 +1,5 @@
 ## Fichiers de travail
-Pour les exercices de cet énoncé, vous allez travailler avec le fichier que vous avez créé dans l'exercice précédent et les tests qui l'accompagnent.
+Pour les exercices de cet énoncé, vous allez travailler avec la fonction que vous avez créée dans l'exercice précédent et les tests qui l'accompagnent.
 
 ## Exercice
 Nous allons faire évoluer la fonction de conversion de temps vu dans l’exercice précédent.
