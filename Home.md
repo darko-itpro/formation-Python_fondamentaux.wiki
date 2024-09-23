@@ -13,6 +13,11 @@ Les pages de ce wiki constituent les exercices pour la formation.
  * [[Les dictionnaires|08-‐-Les-dictionnaires]]
  * [[Une autre fonction|09-‐-Une-autre-fonction]]
  * [[Les paramètres optionnels|10-‐-Fonctions-:-les-paramètres-optionnels]]
+ * [[Exceptions - levée|11-‐-Les-exceptions,-levée]]
+ * [[Exceptions - capture|12-‐-Exceptions,-capture]]
+ * [[Mise en forme de chaines de caractères|13-‐-Mise-en-forme-de-chaines-de-caractères]]
+ * [[Les listes|14-‐-Les-listes]]
+ * [[Les boucles|15-‐-les-boucles]]
 
 ## Informations complémentaires
 ### Utilisation d'un logger
