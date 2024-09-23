@@ -24,9 +24,9 @@ Les étapes de votre fonction devraient être :
 ## Ma soirée…
 J’ai à nouveau 2 heures ce soir et je souhaite regarder des épisodes qu’il me reste à voir de la saison de Big Bang Theory.
 
-Vous allez donc récupérer le retour de `get_season(name)`. Fournissez bien un paramètre pour obtenir une liste d’épisodes, épisodes sous forme de dictionnaires. Obtenez la playlist des épisodes qu’il me reste à voir grâce à la fonction précédente.
+Vous allez donc récupérer le retour de `get_season(show, name)`. Fournissez bien un paramètre `name` pour obtenir une liste d’épisodes avec l'information vus/non vus. Obtenez la playlist des épisodes qu’il me reste à voir grâce à la fonction de la première partie.
 
-Nous allons ensuite simuler le fonctionnement d’un media-center. Affichez le titre de l’épisode suivant et en le supprimant de la playlist. Répétez ceci pour autant d’épisodes que je peux regarder en 2 heures.
+Nous allons ensuite simuler le fonctionnement d’un media-center. Affichez le titre de l’épisode suivant en le supprimant de la playlist. Répétez ceci pour autant d’épisodes que je peux regarder en 2 heures.
 
 Commencez par résoudre le problème au plus simple. Si vous écrivez une fonction, soyez cohérent dans le choix des paramètres.
 Vous pouvez afficher les listes en fin de programme pour valider le traitement.
