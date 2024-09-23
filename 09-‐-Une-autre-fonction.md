@@ -1,5 +1,5 @@
 ## Fichiers de travail
-Pour l'exercice de cet énoncé, vous allez travailler avec un nouveau fichier (la raison se justifiera avec les exercices suivants).
+Pour l'exercice de cet énoncé, vous pouvez travailler avec le fichier contenant la fonction `is_viewed(episode:dict)`.
 
 ## Exercice
 Nous allons créer une seconde fonction qui prend un paramètre `hours` représentant une durée en heures et retourne cette durée en minutes.
