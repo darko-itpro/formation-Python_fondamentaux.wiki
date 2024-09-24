@@ -34,7 +34,7 @@ Déterminer l’indice de cet épisode
 <details>
 <summary>Indice 5</summary>
 Utiliser cet indice pour créer grâce au slicing une nouvelle liste des épisodes qu’il reste à voir.
-</summary>
+</details>
 
 ## Ma soirée…
 J’ai à nouveau 2 heures ce soir et je souhaite regarder des épisodes qu’il me reste à voir de la saison de Big Bang Theory.
