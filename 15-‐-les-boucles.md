@@ -13,13 +13,28 @@ Vous pouvez récupérer la liste des épisodes de Big Bang Theory pour vous fair
 Écrivez une fonction `get_playlist_from(season: list) -> list` qui retourne la liste des épisodes restant à voir. Cette liste commence à partir du premier épisode non vu jusqu’à la fin. Cette fonction retourne donc soit une liste d’épisodes soit une liste vide.
 
 ### Vous coincez ?
-Ne lisez cette partie que si vous avez des difficultés à répondre à la question.
+Si vous avez des difficultés à répondre à la question, vous pouvez consulter les indices suivants :
 Les étapes de votre fonction devraient être :
-* Itérer sur les épisodes. Vous pouvez afficher chaque épisode pour valider que vous le faites.
-* Identifier les épisodes que vous n’avez pas vu. Vous pouvez n’afficher que ceux là lors de votre itération pour valider votre code.
-* Identifier le premier épisode qu’il vous reste à voir. N’affichez alors que celui-là.
-* Déterminer l’indice de cet épisode
-* Utiliser cet indice pour créer grâce au slicing une nouvelle liste des épisodes qu’il reste à voir.
+<details>
+<summary>Indice 1</summary>
+Itérer sur les épisodes. Vous pouvez afficher chaque épisode pour valider que vous le faites.
+</details>
+<details>
+<summary>Indice 2</summary>
+Identifier les épisodes que vous n’avez pas vu. Vous pouvez n’afficher que ceux là lors de votre itération pour valider votre code.
+</details>
+<details>
+<summary>Indice 3</summary>
+Identifier le premier épisode qu’il vous reste à voir. N’affichez alors que celui-là.
+</details>
+<details>
+<summary>Indice 4</summary>
+Déterminer l’indice de cet épisode
+</details>
+<details>
+<summary>Indice 5</summary>
+Utiliser cet indice pour créer grâce au slicing une nouvelle liste des épisodes qu’il reste à voir.
+</summary>
 
 ## Ma soirée…
 J’ai à nouveau 2 heures ce soir et je souhaite regarder des épisodes qu’il me reste à voir de la saison de Big Bang Theory.
