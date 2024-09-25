@@ -1,4 +1,4 @@
-Rappel sur les comprehension lists
+## Aide mémoire
 Une comprehension list permet de créer une liste par transformation d’une liste, par filtre d’une autre liste ou les deux.
 La structure d’une transformation est :
 ```
