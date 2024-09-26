@@ -22,7 +22,7 @@ Un épisode non-vu possède la clef `viewed` associé à la valeur `False` ou ne
 
 Écrivez une fonction  `is_viewed(episode: dict)` qui prends un dictionnaire en paramètre et qui retourne `True` si l’épisode a été vu sinon `False`. N’hésitez pas à utiliser une approche *test-first* pour écrire cette fonction grâce aux données à disposition.
 
-Voici 2 exemples de données (vu pour la première, non vu pour les deux autres) qui vous donnent les cas de test: 
+Voici 2 exemples de données (vu pour les deux premiers, non vu pour les suivants) qui vous donnent les cas de test: 
 ```python
 episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": True}
 episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 3}
