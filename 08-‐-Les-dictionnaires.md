@@ -25,6 +25,8 @@ Un épisode non-vu possède la clef `viewed` associé à la valeur `False` ou ne
 Voici 2 exemples de données (vu pour la première, non vu pour les deux autres) qui vous donnent les cas de test: 
 ```python
 episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": True}
-episode_not_viewed_1 = {"title": "The Conjugal Configuration", "duration": 20, "viewed": False}
-episode_not_viewed_2 = {"title": "The Conjugal Configuration", "duration": 20}
+episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 3}
+episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": False}
+episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 0}
+episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20}
 ```
