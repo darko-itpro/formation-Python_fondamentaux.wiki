@@ -17,7 +17,7 @@ Dans votre script :
 
 ---
 ## Second exercice
-Vous pouvez répondre à cet exercice à la suite du code précédent.
+Vous pouvez répondre à cet exercice à la suite du code précédent dans le fichier source `exo_01a.py`.
 
 La pause de midi du premier jour a durée **72 minutes**. Affichez combien cela fait en heure(s) et minutes (vous pouvez évidemment afficher d’une part les heures et d’autre part les minutes)
 
