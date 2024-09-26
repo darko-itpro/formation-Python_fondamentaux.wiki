@@ -8,11 +8,11 @@ Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suiv
 Après la mise en production, nous avons découvert qu'il pouvait y avoir deux structures de données pour un épisode **non vu** :
 
 ```python
-episode_not_viewed = ["The new Project", 1, 98, False]
+episode_not_viewed = ["The new Project", 1, 98, 0]
 episode_not_viewed = ['Installing the softwares', 2, 42]
 ```
 
-La première contient un booléen à `False` en quatrième position et le second n’a que 3 valeurs.
+La première contient un entier représentant le nombre de vus en quatrième position et le second n’a que 3 valeurs.
 
 Si vous utilisez cette seconde donnée avec votre fonction, elle lèvera une exception.
 
