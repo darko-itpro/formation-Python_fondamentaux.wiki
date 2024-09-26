@@ -4,14 +4,17 @@ Rappel sur le modèle objet que nous utiliserons.
 classDiagram
     direction LR
     class TvShow{
-        +str name
-        -Episode[*] episodes
+        +name : str
+        -episodes : Episode[*] 
         +add_episode(title, number, season_number, duration, year)
     }
+    class Episode{
+        +title : str
+        +number : int
+        +season_number : int
+        +duration=None : int
+        +year=None : int
+    }
     TvShow "1" --> "*" Episode : "Est composé de"
-    Episode: +str title
-    Episode: +int number
-    Episode: +int season_number
-    Episode: +int duration=None
-    Episode: +int year=None
+
 ```
