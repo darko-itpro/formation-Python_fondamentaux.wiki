@@ -15,6 +15,6 @@ classDiagram
         +duration=None : int
         +year=None : int
     }
-    TvShow "1" --> "*" Episode : "Est composé de"
+    TvShow "1" --> "*" Episode : "Contient"
 
 ```
