@@ -8,11 +8,11 @@ La structure de la donnée sera la suivante :
 ```python
 {"title": "The Conjugal Configuration",
  "duration": 20,
- "viewed": False}
+ "viewed": 0}
 ```
 
 ## Prise en main des dictionnaires
-Nous allons commencer par nous faire la main sur cette donnée. Recopiez cette donnée dans un shell intéractif ou un script de brouillon pour faire quelques actions :
+Commencer par nous faire la main sur cette donnée. Recopiez cette donnée dans un shell intéractif ou un script de brouillon pour faire quelques actions :
 
 Affichez le titre.
 Modifiez son statut (il doit devenir « vu ») et affichez la donnée. Bien que le statut "vu/non vu" est un booléen, anticipez qu'il puisse être autre chose.
@@ -29,4 +29,5 @@ episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": False}
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 0}
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20}
+episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "year":2018}
 ```
