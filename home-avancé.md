@@ -10,4 +10,5 @@ Cette page liste les liens vers les exercices pour une version _avancée_ de la 
 - [[Une autre fonction|09-‐-Une-autre-fonction]]
 - [[Les paramètres optionnels|10-‐-Fonctions-:-les-paramètres-optionnels]]
 - [[Levée d'exception|11-‐-Les-exceptions,-levée]]
+- [[Capture des exceptions|12-‐-Exceptions,-capture]]
 
