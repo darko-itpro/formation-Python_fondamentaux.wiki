@@ -1,9 +1,14 @@
 ## Objectifs
 Dans cet exercice, nous allons simuler le comportement du media-center PyFlix.
 
-Dans le module `pyflix.datasource` , la fonction  `get_season()` peut prendre un paramètre qui est le nom (ou identifiant) d’un utilisateur.
+Dans le module `pyflix.datasource` , la fonction  `get_season()` peut prendre deux paramètres, le premier est le nom d'une série, le second est le nom (ou identifiant) d’un utilisateur. Sa signature est `get_season(show_name: str = None, user: str = None)`.
 
-Nous avons vu que nous récupérons alors la liste des épisodes sous forme d’un dictionnaire.
+Nous récupérons alors la liste des épisodes sous forme d’un dictionnaire.
+
+Vous pouvez obtenir les épisodes de The Big Bang Theory de la manière suivante :
+```python
+pyflix.datasource.get_season('The Big Bang Theory', "Sheldon Cooper")
+```
 
 Nous voulons dans un premier temps écrire une fonction qui prends une saison complète en paramètre et retourne la liste des épisodes restant à voir, c’est à dire l’extrait de la liste à partir du premier épisode non vu.
 
