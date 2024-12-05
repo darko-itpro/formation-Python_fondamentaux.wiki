@@ -1,7 +1,16 @@
 ## Fichiers de travail
-Nous avons déjà vu un exemple de donnée structurée sous forme de liste dans un exercice précédent.
+Après la mise en production, nous avons découvert qu'il pouvait y avoir deux structures de données pour un épisode **non vu** :
 
-Il s’agit d’un type de représentation de données que vous obtiendrez dans certains cas comme lors de la lecture de fichiers CSV ou l’interrogation de bases de données. Mais cette structure est « peu pratique ». Aussi, nous allons travailler sur des données structurées en dictionnaires.
+```python
+episode_not_viewed = ["The new Project", 1, 98, 0]
+episode_not_viewed = ['Installing the softwares', 2, 42]
+```
+
+La première contient un entier représentant le nombre de vus en quatrième position et le second n’a que 3 valeurs. Le problème vient de sources de données différentes.
+
+Si vous utilisez cette seconde donnée avec votre fonction, elle lèvera une exception.
+
+Une représentation de données sous forme de liste est obtenue dans certains cas comme lors de la lecture de fichiers CSV ou l’interrogation de bases de données. Mais cette structure est « peu pratique ». Aussi, nous allons travailler sur des données structurées en dictionnaires. La donnée a été chargée sous forme de liste par un parser qui connait la source et la transformera en dictionnaire.
 
 La structure de la donnée sera la suivante :
 
