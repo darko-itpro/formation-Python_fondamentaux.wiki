@@ -2,9 +2,6 @@
 
 Les pages de ce wiki constituent les exercices pour la formation.
 
-## Détails pour une formation avancée
-Le exercices pour la formation avancée sont sur [[la page de liens dédiés|home-avancé]]
-
 ## Liens vers les exercices standards
 
  * [[Découverte du langage|01-‐-Découverte-du-langage]]
