@@ -26,6 +26,7 @@ Voici 2 exemples de données (vu pour les deux premiers, non vu pour les suivant
 ```python
 episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": True}
 episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 3}
+episode_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 3, "viewed": False}
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": False}
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20, "viewed": 0}
 episode_not_viewed = {"title": "The Conjugal Configuration", "duration": 20}
