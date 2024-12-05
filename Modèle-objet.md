@@ -6,7 +6,7 @@ classDiagram
     class TvShow{
         +name : str
         -episodes : Episode[*] 
-        +add_episode(title, number, season_number, duration, year)
+        +add_episode(title, season_number, number, duration, year)
     }
     class Episode{
         +title : str
