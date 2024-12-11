@@ -3,7 +3,7 @@ Dans cet exercice, nous allons simuler le comportement du media-center PyFlix.
 
 Dans le module `pyflix.datasource` , la fonction  `get_season()` peut prendre deux paramètres, le premier est le nom d'une série, le second est le nom (ou identifiant) d’un utilisateur. Sa signature est `get_season(show_name: str = None, user: str = None)`.
 
-Nous récupérons alors la liste des épisodes sous forme d’un dictionnaire.
+Nous récupérons alors la liste des épisodes eux-même sous forme d’un dictionnaire.
 
 Vous pouvez obtenir les épisodes de The Big Bang Theory de la manière suivante :
 ```python
@@ -15,7 +15,7 @@ Nous voulons dans un premier temps écrire une fonction qui prends une saison co
 Vous pouvez récupérer la liste des épisodes de Big Bang Theory pour vous faire des jeux de données. Le retour de cette fonction servira de donnée « de prod’ ».
 
 ## Obtenir la liste des épisodes à voir
-Écrivez une fonction `get_playlist_from(season: list) -> list` qui retourne la liste des épisodes restant à voir. Cette liste commence à partir du premier épisode non vu jusqu’à la fin. Cette fonction retourne donc soit une liste d’épisodes soit une liste vide.
+Écrivez une fonction `get_playlist_from(season: list) -> list` qui retourne la liste des épisodes restant à voir. Cette liste commence à partir du premier épisode non vu jusqu’à la fin. Cette fonction retourne donc une liste d’épisodes qui peut être vide.
 
 ### Vous coincez ?
 Si vous avez des difficultés à répondre à la question, vous pouvez consulter les indices suivants :
@@ -44,7 +44,7 @@ Utiliser cet indice pour créer grâce au slicing une nouvelle liste des épisod
 ## Ma soirée…
 J’ai à nouveau 2 heures ce soir et je souhaite regarder des épisodes qu’il me reste à voir de la saison de Big Bang Theory.
 
-Vous allez donc récupérer le retour de `get_season(show, name)`. Fournissez bien un paramètre `name` pour obtenir une liste d’épisodes avec l'information vus/non vus. Obtenez la playlist des épisodes qu’il me reste à voir grâce à la fonction de la première partie.
+Vous allez donc récupérer le retour de `get_season(show_name: str = None, user: str = None)`. Fournissez bien un paramètre `name` pour obtenir une liste d’épisodes avec l'information vus/non vus. Obtenez la playlist des épisodes qu’il me reste à voir grâce à la fonction de la première partie.
 
 Nous allons ensuite simuler le fonctionnement d’un media-center. Affichez le titre de l’épisode suivant en le supprimant de la playlist. Répétez ceci pour autant d’épisodes que je peux regarder en 2 heures.
 
@@ -52,6 +52,6 @@ Commencez par résoudre le problème au plus simple. Si vous écrivez une foncti
 Vous pouvez afficher les listes en fin de programme pour valider le traitement.
 
 ## Évolution un peu avancée…
-Lorsque vous supprimez un épisode de la playlist, basculez le flag vu/pas vu à `True` dans la liste `bbt_s12`.
+Lorsque vous supprimez un épisode de la playlist, basculez le flag vu/pas vu à `True` dans la liste de référence.
 
 *Indice* : rappelez-vous qu’en Python, tout est référence…
