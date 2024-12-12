@@ -26,3 +26,11 @@ Un petit calcul de vitesse. J’ai parcouru **19, 7 mètres** en **6,892 seconde
 ---
 ## Second exercice
 Reprenez votre fonction `to_minutes(hours, minutes)` et mettez à jour le message d'erreur lors de la levée de l'exception pour être plus informatif.
+
+---
+## Troisième exercice
+Je veux déterminer à quelle heure j'irai me coucher après avoir regardé quelques épisodes de ma série.
+Je regarderai à la suite 7 épisodes de 23 minutes.
+Le début de ma soirée est obtenu par la fonction `pyflix.datasource.get_start_time()`.
+
+Affichez l'heure de coucher sous la forme `"J'irai me coucher à 22h04"`
