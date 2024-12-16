@@ -11,12 +11,12 @@ Les pages de ce wiki constituent les exercices pour la formation.
  * [[Introduction aux tests|06-‐-introduction-aux-tests]] (ce document est surtout un aide-mémoire.
  * [[Les conditionnelles, seconde partie|07-‐-Les-conditionnelles,-seconde-partie]]
  * [[Les dictionnaires|08-‐-Les-dictionnaires]]
- * [[Une autre fonction|09-‐-Une-autre-fonction]]
- * [[Les paramètres optionnels|10-‐-Fonctions-:-les-paramètres-optionnels]]
- * [[Exceptions - levée|11-‐-Les-exceptions,-levée]]
- * [[Exceptions - capture|12-‐-Exceptions,-capture]]
- * [[Mise en forme de chaines de caractères|13-‐-Mise-en-forme-de-chaines-de-caractères]]
- * [[Les listes|14-‐-Les-listes]]
+ * [[Les listes|09-‐-Les-listes]]
+ * [[Une autre fonction|10-‐-Une-fonction-pour-une-playlist]]
+ * [[Les paramètres optionnels|11-‐-Paramètres-optionnels]]
+ * [[Exceptions - levée|12-‐-Les-exceptions,-levée]]
+ * [[Exceptions - capture|13-‐-Exceptions,-capture]]
+ * [[Mise en forme de chaines de caractères|14-‐-Mise-en-forme-de-chaines-de-caractères]]
  * [[Les boucles|15-‐-les-boucles]]
 
 ## Informations complémentaires
