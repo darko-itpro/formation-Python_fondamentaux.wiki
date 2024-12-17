@@ -7,11 +7,11 @@ raise ValueError('un message d'erreur')
 Vous trouverez la liste des exceptions sur [la page de la documentation des exceptions](https://docs.python.org/3/library/exceptions.html).
 
 ## Fichiers de travail
-Pour les exercices de cet énoncé, vous allez travailler avec le fichier contenant la fonction `to_minutes()`.
+Pour les exercices de cet énoncé, vous allez travailler avec le fichier contenant la fonction `add_to_playlist()`.
 
 ## Exercice
-Nous allons donner un comportement cohérent à notre fonction `to_minutes()` : elle ne doit faire le calcul que si les valeurs sont positives ou nulles. 
+Nous allons ajouter une petite validation à cette fonction. Elle ne doit ajouter que des dictionnaires représentant des épisodes soit des dictionnaires possédant la clef `"title"`. 
 
 Commencez par modifier votre fonction pour qu’elle adopte ce comportement.
 
-Comment le code appelant sait-il que le calcul n’a pas été fait ?
+Le code appelant doit savoir que l'ajout n'a pas été fait. Faites donc lever une exception dans ce cas.
