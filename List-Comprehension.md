@@ -1,5 +1,5 @@
 ## Aide mémoire
-Une comprehension list permet de créer une liste par transformation d’une liste, par filtre d’une autre liste ou les deux.
+Une list comprehension permet de créer une liste par transformation d’une liste, par filtre d’une autre liste ou les deux.
 La structure d’une transformation est :
 ```
 [transformation for element in sequence]
@@ -23,7 +23,7 @@ Ce qui peut nous donner quelque chose du type :
 ## Exercice(s)
 Le module `pyflix.datasource`contient une fonction `get_movies()` qui retourne la liste des films Harry Potter. Chaque film est représenté par une liste contenant 3 valeurs : le titre, la durée et si je l’ai vu ou non.
 
-Grâce aux comprehension lists, gréez une liste des titres. Vous devez donc transformer la liste de listes en liste de chaines de caractères.
+Grâce aux list comprehension, gréez une liste des titres. Vous devez donc transformer la liste de listes en liste de chaines de caractères.
 
 Ajoutez par la suite la condition suivante : la liste ne doit contenir que les films qui me restent à voir.
 
