@@ -12,7 +12,7 @@ Les pages de ce wiki constituent les exercices pour la formation.
  * [[Les conditionnelles, seconde partie|07-‐-Les-conditionnelles,-seconde-partie]]
  * [[Les dictionnaires|08-‐-Les-dictionnaires]]
  * [[Les listes|09-‐-Les-listes]]
- * [[Une autre fonction|10-‐-Une-fonction-pour-une-playlist]]
+ * [[Une autre fonction|10-‐-Quelques-fonctions-de-plus]]
  * [[Les paramètres optionnels|11-‐-Paramètres-optionnels]]
  * [[Exceptions - levée|12-‐-Les-exceptions,-levée]]
  * [[Exceptions - capture|13-‐-Exceptions,-capture]]
