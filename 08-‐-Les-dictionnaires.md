@@ -1,4 +1,3 @@
-## Fichiers de travail
 Après la mise en production, nous avons découvert qu'il pouvait y avoir deux structures de données pour un épisode **non vu** :
 
 ```python
@@ -19,6 +18,9 @@ La structure de la donnée sera la suivante :
  "duration": 20,
  "viewed": 0}
 ```
+
+## Fichiers de travail
+Dans un cas réel, nous serions en train de faire une évolution pour remplacer le contenu de `exos\media_utils.py` par un traitement à l'aide de dictionnaires. Dans le cadre d'une formation, afin de conserver les exercices que vous avez réalisé, renommez ce fichier en `exos\media_utils_legacy.py` ainsi que les
 
 ## Prise en main des dictionnaires
 Commencer par nous faire la main sur cette donnée. Recopiez cette donnée dans un shell intéractif ou un script de brouillon pour faire quelques actions :
