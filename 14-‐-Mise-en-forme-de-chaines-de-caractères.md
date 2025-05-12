@@ -25,7 +25,7 @@ Un petit calcul de vitesse. J’ai parcouru **19, 7 mètres** en **6,892 seconde
 
 ---
 ## Second exercice
-Reprenez votre fonction `to_minutes(hours, minutes)` et mettez à jour le message d'erreur lors de la levée de l'exception pour être plus informatif.
+Reprenez votre fonction levant une exception et mettez à jour le message d'erreur lors de la levée de l'exception pour être plus informatif.
 
 ---
 ## Troisième exercice
