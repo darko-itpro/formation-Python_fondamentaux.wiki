@@ -20,18 +20,19 @@ La structure de la donnée sera la suivante :
 ```
 
 ## Fichiers de travail
-Dans un cas réel, nous serions en train de faire une évolution pour remplacer le contenu de `exos\media_utils.py` par un traitement à l'aide de dictionnaires. Dans le cadre d'une formation, afin de conserver les exercices que vous avez réalisé, renommez ce fichier en `exos\media_utils_legacy.py` ainsi que les
+Dans un cas réel, nous serions en train de faire une évolution pour remplacer le contenu de `exos\media_utils.py` par un traitement à l'aide de dictionnaires. Dans le cadre d'une formation, afin de conserver les exercices que vous avez réalisé, renommez ce fichier en `exos\media_utils_legacy.py` ainsi que les tests associés. N'oubliez pas de mettre à jour les import si votre IDE ne vous assiste pas.
 
-## Prise en main des dictionnaires
+## Exercices
+### Prise en main des dictionnaires
 Commencer par nous faire la main sur cette donnée. Recopiez cette donnée dans un shell intéractif ou un script de brouillon pour faire quelques actions :
 
 Affichez le titre.
 Modifiez son statut (il doit devenir « vu ») et affichez la donnée. Bien que le statut "vu/non vu" est un booléen, anticipez qu'il puisse être autre chose.
 
-## Une fonction pour le statut
+### Une fonction pour le statut
 Un épisode non-vu possède la clef `viewed` associé à la valeur `False` ou ne possède pas cette clef. Essayez de déterminer comment gérer la situation.
 
-Écrivez une fonction  `is_viewed(episode: dict)` qui prends un dictionnaire en paramètre et qui retourne `True` si l’épisode a été vu sinon `False`. N’hésitez pas à utiliser une approche *test-first* pour écrire cette fonction grâce aux données à disposition.
+Dans le module `exos\media_utils.py`, écrivez une fonction  `is_viewed(episode: dict)` qui prends un dictionnaire en paramètre et qui retourne `True` si l’épisode a été vu sinon `False`. N’hésitez pas à utiliser une approche *test-first* pour écrire cette fonction grâce aux données à disposition.
 
 Voici 2 exemples de données (vu pour les deux premiers, non vu pour les suivants) qui vous donnent les cas de test: 
 ```python
