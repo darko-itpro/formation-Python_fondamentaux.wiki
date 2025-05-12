@@ -2,7 +2,7 @@ Les deux exercices sont indépendants.
 
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suivants :
-* `exos/media_utils.py`que vous avez créé précédemment.
+* `exos/media_utils.py` que vous avez créé précédemment.
 
 ## Exercice
 Après la mise en production, nous avons découvert qu'il pouvait y avoir deux structures de données pour un épisode **non vu** :
@@ -14,7 +14,7 @@ episode_not_viewed = ['Installing the softwares', 2, 42]
 
 La première contient un entier représentant le nombre de vus en quatrième position et le second n’a que 3 valeurs.
 
-Si vous utilisez cette seconde donnée avec votre fonction, elle lèvera une exception.
+Si vous utilisez cette seconde donnée avec votre fonction `is_viewed(episode:list)`, elle lèvera une exception.
 
 Faite évoluer la fonction pour qu’un épisode n’ayant pas l’information « vu » (qui n’a donc que 3 données) soit considéré comme « non-vu ».
 
