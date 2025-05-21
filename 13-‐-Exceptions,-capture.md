@@ -21,7 +21,7 @@ finally:
 
 ## Fichiers de travail
 Pour les exercices de cet énoncé, vous allez revenir sur un des premiers fichiers :
-* `stage/exo_01.py`qui vous est fourni.
+* `exos/dase/exo_01b.py`qui vous est fourni.
 
 ## Exercice
 Pour la mise en pratique de la capture des exceptions, nous allons simplement modifier le code de cet exercice.
