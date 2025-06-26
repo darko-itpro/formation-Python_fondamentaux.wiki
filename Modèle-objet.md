@@ -1,11 +1,13 @@
 # Rappel sur le modèle objet que nous utiliserons.
 
+Pour la partie objet, nous allons travailler sur ce modèle objet destiné à gérer une notion de *série télévisée*. Ce modèle est destiné à être didactique, il n'est donc pas exhaustif pour ce type de gestion mais couvre tout ce qui sera abordé pendant la formation.
+
 ```mermaid
 classDiagram
     direction LR
     class TvShow{
         +name : str
-        -episodes : Episode[*] 
+        +episodes : Episode[*] 
         +add_episode(title, season_number, number, duration, year)
     }
     class Episode{
@@ -19,6 +21,14 @@ classDiagram
 
 ```
 
+Ce diagramme ne décrit cependant pas les constructeurs. Ceux-ci doivent être :
+```python
+TvShow(name:str)
+Episode(title:str, season_number:int, number:int, duration:int=None, year:int=None)
+```
+Notez que l'ordre des attributs et l'ordre des paramètres du constructeur peuvent n'avoir aucun rapport entre eux.
+
+## Utiliser le modèle
 Pour alimenter ce modèle avec des données, vous disposez d'une fonction `pyflix.datasource.load_show(name=None)` dans la bibliothèque `pyschoollib`. Vous pouvez l'utiliser de la manière suivante :
 
 ```python
