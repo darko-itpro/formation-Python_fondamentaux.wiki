@@ -47,3 +47,12 @@ La donnée `episode_data` est un N-uplet contenant :
  - l'année de diffusion de l'épisode
 
 Vous pouvez fournir un argument à `name` qui doit être un nom de série et donc filtrer sur cette série. Vous pouvez obtenir la liste des séries connues par `pyflix.datasource.get_shows_names()`.
+
+## Un pipeline
+Dans le code à votre disposition, vous avez un scripte qui exploite les différents composants abordés afin de charger les données d'un CSV pour alimenter les objets de connexion aux bases de données SQLite. Vous pouvez l'exécuter avec :
+
+```python
+python -m demos.pyflix.load_and_display
+```
+
+Vous pouvez modifier le module `demos.pyflix.load_and_display` pour utiliser votre implémentation de la *médiathèque*… si vous avez bien respecté les specs.
