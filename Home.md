@@ -1,7 +1,7 @@
 # Bienvenu sur le Wiki de la formation Python, les fondamentaux.
 
 > [!WARNING]
-> À partir de novembre 2025, le contenu du wiki migrera vers les pages GitHub. L'URL sera indiquée ici.
+> À partir de novembre 2025, le contenu du wiki migrera vers [les pages GitHub](https://darko-itpro.github.io/formation-Python_fondamentaux/).
 
 Les pages de ce wiki constituent les exercices pour la formation.
 
